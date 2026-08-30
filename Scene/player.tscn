@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://b21qkqkqbk1rb"]
+
+[ext_resource type="Texture2D" uid="uid://dpnamrki02u2h" path="res://Assets/Player/Run/Run (1).png" id="1_2sw5t"]
+[ext_resource type="Script" uid="uid://mctpkvn35bbk" path="res://Scene/Player.cs" id="1_ij4jb"]
+[ext_resource type="Texture2D" uid="uid://bkaklal1j01j3" path="res://Assets/Player/Run/Run (2).png" id="2_ij4jb"]
+[ext_resource type="Texture2D" uid="uid://dg6wpjhy362d" path="res://Assets/Player/Run/Run (3).png" id="3_c68nv"]
+[ext_resource type="Texture2D" uid="uid://434qsgwih3as" path="res://Assets/Player/Run/Run (4).png" id="4_c31lq"]
+[ext_resource type="Texture2D" uid="uid://qbyy42kaj5lc" path="res://Assets/Player/Run/Run (5).png" id="5_2dof7"]
+[ext_resource type="Texture2D" uid="uid://dj4mma3ywakw2" path="res://Assets/Player/Run/Run (6).png" id="6_4ao7i"]
+[ext_resource type="Texture2D" uid="uid://d16re0s74qkv" path="res://Assets/Player/Run/Run (7).png" id="7_1sypm"]
+[ext_resource type="Texture2D" uid="uid://clapj4ynh6o07" path="res://Assets/Player/Run/Run (8).png" id="8_fn0wv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eqmt2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2sw5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ij4jb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_c68nv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_c31lq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2dof7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4ao7i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1sypm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fn0wv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 16.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_v2a58"]
+radius = 48.0
+height = 108.0
+
+[node name="Player" type="CharacterBody2D" unique_id=2023521464]
+script = ExtResource("1_ij4jb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1584649663]
+position = Vector2(-37.499996, -396.5)
+scale = Vector2(0.54264706, 0.45974582)
+sprite_frames = SubResource("SpriteFrames_eqmt2")
+autoplay = "default"
+frame_progress = 0.41017082
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1851911765]
+position = Vector2(-117, -367)
+shape = SubResource("CapsuleShape2D_v2a58")
+metadata/_edit_group_ = true
